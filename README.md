@@ -64,6 +64,16 @@ LLM, RAG, Agentic AI, 데이터 분석, 백엔드 API를 연결해 실제 사용
 
 ---
 
+## Open Source Contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| [Soju06/codex-lb](https://github.com/Soju06/codex-lb/pull/1000) | Account capacity recovery 상황에서 streaming client가 끊기지 않도록 keepalive/status frame, retry 흐름, HTTP bridge/WebSocket 경로, unit test를 보강 | Merged PR |
+| [openai/codex](https://github.com/openai/codex/issues/28445) | Responses-compatible streaming provider가 non-content status update를 turn status UI에 표시할 수 있도록 `StreamStatus` 경로와 compare branch를 제안 | Open issue / proposal |
+| [nth5693/gemini-kit](https://github.com/nth5693/gemini-kit/pull/21) | 최신 Gemini CLI 호환을 위해 agent Markdown 파일에 mandatory YAML frontmatter를 추가하는 수정 제안 | Closed PR |
+
+---
+
 ## Timeline
 
 ### 2026
