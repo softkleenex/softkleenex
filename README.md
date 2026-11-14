@@ -7,10 +7,47 @@ LLM, RAG, Agentic AI, 데이터 분석, 백엔드 API를 연결해 실제 사용
   <a href="https://github.com/softkleenex"><img src="https://img.shields.io/badge/GitHub-softkleenex-181717?style=flat-square&logo=github&logoColor=white"/></a>
   <a href="https://kaggle.com/softkleenex"><img src="https://img.shields.io/badge/Kaggle-softkleenex-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/></a>
   <a href="https://solved.ac/softkleenex"><img src="https://img.shields.io/badge/Solved.ac-Gold-dfb119?style=flat-square"/></a>
+  <a href="https://softkleenex.github.io/"><img src="https://img.shields.io/badge/Blog-Softkleenex%20Archive-111111?style=flat-square&logo=githubpages&logoColor=white"/></a>
 </p>
 
 ---
 
+## Blog
+
+AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으면 다음에 쓸 수 없어서,
+무엇을 검증했고 어디서 틀렸는지를 같이 남깁니다.
+
+**[softkleenex.github.io](https://softkleenex.github.io/)** · [글 목록](https://softkleenex.github.io/posts/) · [소개](https://softkleenex.github.io/about/) · [RSS](https://softkleenex.github.io/feed.xml)
+
+### 회고 23편
+
+| 회고 | 날짜 | 코드 |
+|---|---|---|
+| [AI_TOP_100 2026 온라인 예선 회고](https://softkleenex.github.io/posts/2026-ai-top-100-preliminary/) | 2026-11-04 | — |
+| [국립국어원 AI말평 글쓰기 채점 능력 평가 회고](https://softkleenex.github.io/posts/korean-writing-assessment-2026/) | 2026-08-28 | — |
+| [Global Quantum AI 회고](https://softkleenex.github.io/posts/2026-quantum-ai-competition/) | 2026-08-10 | [quantum-ai-competition-2026](https://github.com/softkleenex/quantum-ai-competition-2026) |
+| [THE COLOR HOUSE 제작기](https://softkleenex.github.io/posts/2026-the-color-house/) | 2026-07-21 | [2026-bbia-aibb-color-house](https://github.com/softkleenex/2026-bbia-aibb-color-house) |
+| [2026 NYPC 회고록](https://softkleenex.github.io/posts/2026-nypc-retrospective/) | 2026-07-20 | [2026_nypc](https://github.com/softkleenex/2026_nypc) |
+| [Hull Tactical 시장 예측](https://softkleenex.github.io/posts/kaggle-hull-tactical-prediction/) | 2026-06-30 | [kaggle-hull-tactical-prediction](https://github.com/softkleenex/kaggle-hull-tactical-prediction) |
+| [한화생명 공모전 LifeTwin AI](https://softkleenex.github.io/posts/hlftc/) | 2026-06-28 | [hlftc](https://github.com/softkleenex/hlftc) |
+| [웹 미니게임 해커톤 회고](https://softkleenex.github.io/posts/dacon-webgamming/) | 2026-06-28 | [dacon-webgamming](https://github.com/softkleenex/dacon-webgamming) |
+| [ETRI 휴먼 이해 대회 회고](https://softkleenex.github.io/posts/dacon-etri-human-understanding/) | 2026-06-26 | [dacon-etri-human-understanding](https://github.com/softkleenex/dacon-etri-human-understanding) |
+| [모기 궤적 예측 대회 회고](https://softkleenex.github.io/posts/dacon-mosquito-trajectory-prediction/) | 2026-05-06 | [dacon-mosquito-trajectory-prediction](https://github.com/softkleenex/dacon-mosquito-trajectory-prediction) |
+| [DACON 대회 시작 템플릿](https://softkleenex.github.io/posts/dacon-base/) | 2026-05-06 | [dacon-base](https://github.com/softkleenex/dacon-base) |
+| [Stanford RNA 3D 예측](https://softkleenex.github.io/posts/kaggle-stanford-rna-3d-folding-2/) | 2026-05-04 | [kaggle-stanford-rna-3d-folding-2](https://github.com/softkleenex/kaggle-stanford-rna-3d-folding-2) |
+| [Deep Past 아카드어 번역](https://softkleenex.github.io/posts/kaggle-dpc-tate/) | 2026-05-04 | [kaggle-dpc-tate](https://github.com/softkleenex/kaggle-dpc-tate) |
+| [MedGemma 임상 RAG 번역](https://softkleenex.github.io/posts/kaggle-medgemma-clinical-rag-pipeline/) | 2026-02-21 | [kaggle-medgemma-clinical-rag-pipeline](https://github.com/softkleenex/kaggle-medgemma-clinical-rag-pipeline) |
+| [Kaggle S6E2 심장질환 예측](https://softkleenex.github.io/posts/kaggle-heart-disease-prediction/) | 2026-02-13 | [kaggle-heart-disease-prediction](https://github.com/softkleenex/kaggle-heart-disease-prediction) |
+| [HAI 2025 딥페이크 탐지 회고](https://softkleenex.github.io/posts/dacon-hai-2025/) | 2026-01-28 | [kaggle-hai-2025](https://github.com/softkleenex/kaggle-hai-2025) |
+| [K리그 패스 좌표 예측 회고](https://softkleenex.github.io/posts/dacon-k-league-pass-prediction/) | 2026-01-18 | [dacon-k-league-pass-prediction](https://github.com/softkleenex/dacon-k-league-pass-prediction) |
+| [MAI 유전체 모델 대회 회고](https://softkleenex.github.io/posts/dacon-mai-glm-2025/) | 2025-11-28 | [dacon-mai-glm-2025](https://github.com/softkleenex/dacon-mai-glm-2025) |
+| [ARC Prize 2025 추상 추론](https://softkleenex.github.io/posts/kaggle-arc-prize-2025/) | 2025-11-17 | [kaggle-arc-prize-2025](https://github.com/softkleenex/kaggle-arc-prize-2025) |
+| [Jigsaw ACRC 룰 위반 분류](https://softkleenex.github.io/posts/kaggle-jigsaw-acrc-portfolio/) | 2025-10-25 | [kaggle-jigsaw-acrc-portfolio](https://github.com/softkleenex/kaggle-jigsaw-acrc-portfolio) |
+| [Toss CTR 예측 대회 회고](https://softkleenex.github.io/posts/dacon-toss-ctr-prediction/) | 2025-10-13 | [dacon-toss-ctr-prediction](https://github.com/softkleenex/dacon-toss-ctr-prediction) |
+| [해운물류 센서 이상탐지 회고](https://softkleenex.github.io/posts/dacon-shipping-anomaly-detection/) | 2025-10-02 | [dacon-shipping-anomaly-detection](https://github.com/softkleenex/dacon-shipping-anomaly-detection) |
+| [자동차 뉴스 분류 프롬프트 대회 회고](https://softkleenex.github.io/posts/dacon-car-news-classification/) | 2025-09-23 | [dacon-car-news-classification](https://github.com/softkleenex/dacon-car-news-classification) |
+
+---
 ## Profile
 
 - **AI Service Engineering**: LLM/RAG/Agent를 활용한 사용자-facing 서비스 구현
