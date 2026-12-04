@@ -34,7 +34,7 @@ AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으
 
 **[softkleenex.github.io](https://softkleenex.github.io/)** · [글 목록](https://softkleenex.github.io/posts/) · [소개](https://softkleenex.github.io/about/) · [RSS](https://softkleenex.github.io/feed.xml)
 
-### 회고 25편
+### 글 26편
 
 | 회고 | 날짜 | 코드 |
 |---|---|---|
