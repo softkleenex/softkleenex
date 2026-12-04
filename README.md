@@ -1,7 +1,7 @@
 # Sangjae Lee | AI/ML Engineer
 
-LLM, RAG, Agentic AI, 데이터 분석, 백엔드 API를 연결해 실제 사용 가능한 AI 서비스를 만드는 데 관심이 있습니다.  
-경북대학교 글로벌소프트웨어융합 전공으로, 모델 실험에서 끝내지 않고 검색, 도구 호출, 평가, 배포까지 이어지는 흐름을 프로젝트로 정리해 왔습니다.
+현업이 손으로 하던 확인 업무를 AI 에이전트로 옮기고, 그 결과가 맞는지 데이터로 다시 재는 일을 합니다.  
+경북대학교 글로벌소프트웨어융합전공(부전공 인공지능), 2027.02 졸업예정. 카카오테크 캠퍼스 4기 Agentic AI 서비스 개발 수료.
 
 <p align="left">
   <a href="https://github.com/softkleenex"><img src="https://img.shields.io/badge/GitHub-softkleenex-181717?style=flat-square&logo=github&logoColor=white"/></a>
@@ -12,6 +12,21 @@ LLM, RAG, Agentic AI, 데이터 분석, 백엔드 API를 연결해 실제 사용
 
 ---
 
+## Recent (2026 하반기)
+
+| Project | 한 일 | Link |
+|---|---|---|
+| 선한레이더 (카카오테크 캠퍼스 4기, 6인 팀 팀장) | 결식아동 지원 가게 명단을 AI가 조사하고 LTE 모뎀으로 실제 전화해 확인. 본인은 Spring Boot 백엔드의 확인 전화 연동과 Flyway 도입, 경산시 명단 232건 공공 자료 대조(자동 판정 폐업 52건 → 8건)와 38곳 전화 확인 | [회고](https://softkleenex.github.io/posts/2026-kakao-tech-campus-retrospective/) (저장소 비공개) |
+| 문서 파싱 API 독립 검증 | 공개 벤치마크 200쪽 × 7개 서비스 출력을 공식 평가기로 재채점해 리더보드 재현, 놓친 표·오검출·95% 신뢰구간 추가 측정, 한국어 30쪽 직접 제작 | [Kaggle](https://www.kaggle.com/code/softkleenex/upstage-dp-bench-independent-audit) · [한국어](https://www.kaggle.com/code/softkleenex/korean-docparse-check) |
+| OOD 성능 예측 감사 연구 (개인) | 라벨 없는 OOD 성능 예측 점수가 모델 선택에 쓸 만한지 사전등록 실험으로 감사, TMLR 투고·심사 중 | [ood-performance-predictors-audit-public](https://github.com/softkleenex/ood-performance-predictors-audit-public) |
+| ElasticMLA (개인) | MLA KV 캐시를 토큰별로 줄일 수 있는지 30M~250M 모델 직접 학습으로 측정, 부정적 결과까지 기록 | [elasticmla](https://github.com/softkleenex/elasticmla) |
+| 카카오톡 LLM 상담 에이전트 | 1초 웹훅 제한을 즉시 응답 + 콜백 구조로 해결(최대 13ms), 대회 심사 33시간 무중단 운영 | [kakao-bot-llm-agent](https://github.com/softkleenex/kakao-bot-llm-agent) |
+| open-primeagent | 코딩 에이전트용 MCP 서버, PyPI 배포, 불리한 벤치마크까지 공개 | [open-primeagent](https://github.com/softkleenex/open-primeagent) |
+| claude-lb | Claude 구독·API 키를 묶어 쓰는 셀프호스팅 게이트웨이 | [claude-lb](https://github.com/softkleenex/claude-lb) |
+| soem-qnx | EtherCAT 마스터(SOEM)를 QNX 8.0에 포팅, QEMU용 가상 세그먼트 | [soem-qnx](https://github.com/softkleenex/soem-qnx) |
+
+---
+
 ## Blog
 
 AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으면 다음에 쓸 수 없어서,
@@ -19,12 +34,14 @@ AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으
 
 **[softkleenex.github.io](https://softkleenex.github.io/)** · [글 목록](https://softkleenex.github.io/posts/) · [소개](https://softkleenex.github.io/about/) · [RSS](https://softkleenex.github.io/feed.xml)
 
-### 회고 23편
+### 회고 25편
 
 | 회고 | 날짜 | 코드 |
 |---|---|---|
-| [AI_TOP_100 2026 온라인 예선 회고](https://softkleenex.github.io/posts/2026-ai-top-100-preliminary/) | 2026-11-04 | — |
-| [국립국어원 AI말평 글쓰기 채점 능력 평가 회고](https://softkleenex.github.io/posts/korean-writing-assessment-2026/) | 2026-08-28 | — |
+| [문서 파싱 API 독립 검증](https://softkleenex.github.io/posts/2026-document-parse-independent-audit/) | 2026-11-24 | [Kaggle](https://www.kaggle.com/code/softkleenex/upstage-dp-bench-independent-audit) |
+| [카카오테크캠퍼스 4기 회고](https://softkleenex.github.io/posts/2026-kakao-tech-campus-retrospective/) | 2026-11-20 | 비공개 |
+| [AI_TOP_100 2026 온라인 예선 회고](https://softkleenex.github.io/posts/2026-ai-top-100-preliminary/) | 2026-11-04 | - |
+| [국립국어원 AI말평 글쓰기 채점 능력 평가 회고](https://softkleenex.github.io/posts/korean-writing-assessment-2026/) | 2026-08-28 | - |
 | [Global Quantum AI 회고](https://softkleenex.github.io/posts/2026-quantum-ai-competition/) | 2026-08-10 | [quantum-ai-competition-2026](https://github.com/softkleenex/quantum-ai-competition-2026) |
 | [THE COLOR HOUSE 제작기](https://softkleenex.github.io/posts/2026-the-color-house/) | 2026-07-21 | [2026-bbia-aibb-color-house](https://github.com/softkleenex/2026-bbia-aibb-color-house) |
 | [2026 NYPC 회고록](https://softkleenex.github.io/posts/2026-nypc-retrospective/) | 2026-07-20 | [2026_nypc](https://github.com/softkleenex/2026_nypc) |
@@ -77,7 +94,7 @@ AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으
 |---|---|---|
 | [MDGA / LivingLab 2026](https://github.com/softkleenex/livinglab_2026) | 농림/스마트팜 데이터를 결합해 합성 데이터와 AI 인사이트를 제공하는 리빙랩 프로젝트. 기획, MVP, 발표, 수료/선정 자료까지 정리 | FastAPI, React, PostgreSQL, Gemini, Product |
 | [Barrier-Free AI Travel Orchestrator](https://github.com/softkleenex/tour_prompton) | 보행 약자를 위한 무장애 여행 코스 추천 프로토타입. 날씨 위험 감지, 무장애 API/RAG 검증, 멀티에이전트 오케스트레이션 설계 | LangGraph, RAG, OpenAPI, Multi-Agent |
-| [PIIX Contest Award - Cloud-I](https://github.com/softkleenex/piix_contest_award) | 감정 회고 무드등 제품 콘셉트로 2026 PIIX Contest 대상 수상. 생성형 AI 이미지 반복 실험과 제품 설명 정리 | Generative AI, Product Design, Prompting |
+| [Cloud-I (작심삼일 방지템 콘테스트 대상)](https://github.com/softkleenex/piix_contest_award) | 감정 회고 무드등 제품 콘셉트로 2026 작심삼일 방지템 만들기 콘테스트 대상(주식회사 프롬프트타운). 생성형 AI 이미지 반복 실험과 제품 설명 정리 | Generative AI, Product Design, Prompting |
 
 ### ML / Data / Backend
 
@@ -93,7 +110,6 @@ AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으
 
 | Project | Summary | Keywords |
 |---|---|---|
-| [HAI 2025 Deepfake Detection](https://github.com/softkleenex/kaggle-hai-2025) | 딥페이크 영상 탐지 대회 상위 9%. DINOv2, EfficientNet, pseudo-labeling, TTA를 활용한 도메인 갭 대응 | PyTorch, Vision, Ensemble |
 | [Genomic Variant Detection](https://github.com/softkleenex/dacon-mai-glm-2025) | 유전체 변이 민감도 예측 대회 상위 11.1%. DNA sequence embedding과 contrastive learning 실험 | PyTorch, Genomics, Embedding |
 | [Shipping Anomaly Detection](https://github.com/softkleenex/dacon-shipping-anomaly-detection) | 해운물류 센서 이상신호 분류 대회 상위 24.9%. 52개 센서에서 통계/상호작용/클러스터링 피처 구성 | Anomaly Detection, Feature Engineering |
 | [Jigsaw ACRC Debugging Case Study](https://github.com/softkleenex/kaggle-jigsaw-acrc-portfolio) | 커뮤니티 규칙 위반 분류 대회에서 LoRA adapter/base model mismatch를 분석한 production ML 디버깅 회고 | NLP, LoRA, Debugging |
@@ -105,7 +121,9 @@ AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으
 
 | Project | Contribution | Status |
 |---|---|---|
-| [Soju06/codex-lb](https://github.com/Soju06/codex-lb/pull/1000) | Account capacity recovery 상황에서 streaming client가 끊기지 않도록 keepalive/status frame, retry 흐름, HTTP bridge/WebSocket 경로, unit test를 보강 | Merged PR |
+| [Soju06/codex-lb #1000](https://github.com/Soju06/codex-lb/pull/1000) | 계정 용량이 회복되는 동안 스트림이 끊기지 않도록 keepalive/status frame과 재시도 흐름, 테스트 보강 | Merged |
+| [Soju06/codex-lb #1401](https://github.com/Soju06/codex-lb/pull/1401) | 멈춘 HTTP bridge 요청을 새 계정으로 페일오버 | Merged |
+| [Soju06/codex-lb #1417](https://github.com/Soju06/codex-lb/pull/1417) | 쓸 수 없게 된 계정에 묶인 오래된 세션 매핑 정리 | Merged |
 | [openai/codex](https://github.com/openai/codex/issues/28445) | Responses-compatible streaming provider가 non-content status update를 turn status UI에 표시할 수 있도록 `StreamStatus` 경로와 compare branch를 제안 | Open issue / proposal |
 | [nth5693/gemini-kit](https://github.com/nth5693/gemini-kit/pull/21) | 최신 Gemini CLI 호환을 위해 agent Markdown 파일에 mandatory YAML frontmatter를 추가하는 수정 제안 | Closed PR |
 
@@ -118,7 +136,7 @@ AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으
 - **Jun**: [Barrier-Free AI Travel Orchestrator](https://github.com/softkleenex/tour_prompton) - 무장애 여행 멀티에이전트 프로토타입
 - **May**: [Stanford RNA 3D Folding 2](https://github.com/softkleenex/kaggle-stanford-rna-3d-folding-2) - autonomous LLM MLOps 실험
 - **Mar - May**: [MDGA / LivingLab 2026](https://github.com/softkleenex/livinglab_2026) - 리빙랩 기반 AI 데이터 플랫폼 MVP
-- **Mar - Apr**: [2026 PIIX Contest Award](https://github.com/softkleenex/piix_contest_award) - 생성형 AI 제품 콘셉트, 대상
+- **Mar - Apr**: [Cloud-I](https://github.com/softkleenex/piix_contest_award) - 작심삼일 방지템 만들기 콘테스트 대상
 - **Jan - Feb**: [MedGemma Clinical RAG Pipeline](https://github.com/softkleenex/kaggle-medgemma-clinical-rag-pipeline) - 의료 RAG/dual-agent 파이프라인
 - **Jan - Feb**: [Heart Disease Prediction](https://github.com/softkleenex/kaggle-heart-disease-prediction) - 정형 데이터 ML 앙상블
 - **Jan**: [Weather Life MCP](https://github.com/softkleenex/weather-life-mcp) - MCP 기반 생활/날씨 도구 서버
@@ -148,7 +166,7 @@ AI 대회 회고와 생성형 디자인 제작기를 씁니다. 점수만 적으
 
 ### Backend / Data / Deployment
 
-`FastAPI` `REST API` `Docker` `GCP` `Railway` `Oracle DB` `SQL` `Streamlit`
+`FastAPI` `Java` `Spring Boot` `PostgreSQL` `Flyway` `REST API` `Docker` `GCP` `Railway` `Oracle DB` `SQL` `Streamlit`
 
 ### Product / Frontend
 
